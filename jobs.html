@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jobs | HireHubAI</title>
+    <link rel="stylesheet" href="jobs.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="logo"><span>HireHubAI</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="applications.html">Applications</a>
+            <a href="saved-jobs.html">Saved Jobs</a>
+            <a href="profile.html">Profile</a>
+            <!-- <a href="jobs.html">Jobs</a> -->
+            <!-- <a href="contact.html">Contact us</a> -->
+            <!-- <a href="login.html" class="btn">Login</a> -->
+            <a href="#" class="btn" id="logoutBtn">Logout</a>
+        </nav>
+    </header>
+    
+    <section class="page-header">
+        <h1>Find Your Next Job</h1>
+        <p>Browse AI-recommended opportunities tailored for you</p>
+    </section>
+    
+    <section class="jobs-container">
+        <aside class="filters">
+            <h3>Filters</h3>
+            <label>Keyword</label>
+            <input type="text" id="keywordFilter" placeholder="Job title or skill">
+            <label>Location</label>
+            <input type="text" id="locationFilter" placeholder="City or Remote">
+            <select id="experienceFilter">
+                <option value="any">Any</option>
+                <option value="fresher">Fresher</option>
+                <option value="1-3">1–3 Years</option>
+                <option value="3-5">3–5 Years</option>
+                <option value="5+">5+ Years</option>
+            </select>
+            <select id="typeFilter">
+                <option value="any">Any</option>
+                <option value="full time">Full Time</option>
+                <option value="internship">Internship</option>
+                <option value="contract">Contract</option>
+            </select>
+            <button class="filter-btn" id="applyFilters">Apply Filters</button>
+        </aside>
+        
+        <div class="job-list">
+            <!-- one -->
+            <div class="job-card" data-title="frontend developer" data-location="bengaluru" data-type="full time" data-exp="1-3">
+                <h3>Frontend Developer</h3>
+                <p class="company">TechNova Solutions</p>
+                <p class="location">📍 Bengaluru | ₹6–8 LPA</p>
+                <p class="desc">React developer with strong UI/UX skills.</p>
+                <div class="job-actions">
+                    <a href="job-details.html#frontend-developer" class="view-btn">View</a>
+                    <button class="apply-btn">Apply</button>
+                </div>
+            </div>
+            <!-- two -->
+            <div class="job-card" data-title="backend developer" data-location="hyderabad" data-type="full time" data-exp="1-3">
+                <h3>Java Backend Developer</h3>
+                <p class="company">CloudEdge</p>
+                <p class="location">📍 Hyderabad | ₹8–10 LPA</p>
+                <p class="desc">Spring Boot developer with REST API experience.</p>
+                <div class="job-actions">
+                    <a href="job-details.html#backend-developer" class="view-btn">View</a>
+                    <button class="apply-btn">Apply</button>
+                </div>
+            </div>
+            <!-- three -->
+            <div class="job-card" data-title="data analyst" data-location="remote" data-type="full time" data-exp="1-3">
+                <h3>Data Analyst</h3>
+                <p class="company">InsightWorks</p>
+                <p class="location">📍 Remote | ₹5–7 LPA</p>
+                <p class="desc">Analyze data and generate insights using Python.</p>
+                <div class="job-actions">
+                    <a href="job-details.html#data-analyst" class="view-btn">View</a>
+                    <button class="apply-btn">Apply</button>
+                </div>
+            </div>
+<!-- 1 -->
+<div class="job-card" data-title="frontend developer" data-location="bengaluru" data-type="full time" data-exp="1-3">
+    <h3>Frontend Developer</h3>
+    <p class="company">TechNova</p>
+    <p class="location">📍 Bengaluru | ₹6–8 LPA</p>
+    <p class="desc">React developer with strong UI skills.</p>
+    <div class="job-actions">
+        <a href="job-details.html#frontend-developer" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 2 -->
+<div class="job-card" data-title="backend developer" data-location="hyderabad" data-type="full time" data-exp="1-3">
+    <h3>Java Backend Developer</h3>
+    <p class="company">CloudEdge</p>
+    <p class="location">📍 Hyderabad | ₹8–10 LPA</p>
+    <p class="desc">Spring Boot developer with REST API experience.</p>
+    <div class="job-actions">
+        <a href="job-details.html#backend-developer" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 3 -->
+<div class="job-card" data-title="data analyst" data-location="remote" data-type="full time" data-exp="fresher">
+    <h3>Data Analyst</h3>
+    <p class="company">InsightWorks</p>
+    <p class="location">📍 Remote | ₹5–7 LPA</p>
+    <p class="desc">Analyze data using Python & SQL.</p>
+    <div class="job-actions">
+        <a href="job-details.html#data-analyst" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 4 -->
+<div class="job-card" data-title="ui ux designer" data-location="pune" data-type="full time" data-exp="1-3">
+    <h3>UI/UX Designer</h3>
+    <p class="company">Designify</p>
+    <p class="location">📍 Pune | ₹4–6 LPA</p>
+    <p class="desc">Design user-friendly web interfaces.</p>
+    <div class="job-actions">
+        <a href="job-details.html#uiux" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 5 -->
+<div class="job-card" data-title="python developer" data-location="chennai" data-type="full time" data-exp="1-3">
+    <h3>Python Developer</h3>
+    <p class="company">CodeLabs</p>
+    <p class="location">📍 Chennai | ₹6–9 LPA</p>
+    <p class="desc">Backend development using Django.</p>
+    <div class="job-actions">
+        <a href="job-details.html#python" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 6 -->
+<div class="job-card" data-title="mern stack developer" data-location="bengaluru" data-type="full time" data-exp="1-3">
+    <h3>MERN Stack Developer</h3>
+    <p class="company">WebCraft</p>
+    <p class="location">📍 Bengaluru | ₹7–10 LPA</p>
+    <p class="desc">MongoDB, Express, React, Node.</p>
+    <div class="job-actions">
+        <a href="job-details.html#mern" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 7 -->
+<div class="job-card" data-title="software tester" data-location="kochi" data-type="full time" data-exp="fresher">
+    <h3>Software Tester</h3>
+    <p class="company">QualitySoft</p>
+    <p class="location">📍 Kochi | ₹3–4 LPA</p>
+    <p class="desc">Manual & automation testing.</p>
+    <div class="job-actions">
+        <a href="job-details.html#tester" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 8 -->
+<div class="job-card" data-title="android developer" data-location="hyderabad" data-type="full time" data-exp="1-3">
+    <h3>Android Developer</h3>
+    <p class="company">AppNest</p>
+    <p class="location">📍 Hyderabad | ₹6–8 LPA</p>
+    <p class="desc">Build Android apps using Kotlin.</p>
+    <div class="job-actions">
+        <a href="job-details.html#android" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 9 -->
+<div class="job-card" data-title="ios developer" data-location="bengaluru" data-type="full time" data-exp="1-3">
+    <h3>iOS Developer</h3>
+    <p class="company">AppleSoft</p>
+    <p class="location">📍 Bengaluru | ₹7–9 LPA</p>
+    <p class="desc">Swift & iOS app development.</p>
+    <div class="job-actions">
+        <a href="job-details.html#ios" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 10 -->
+<div class="job-card" data-title="devops engineer" data-location="remote" data-type="full time" data-exp="3-5">
+    <h3>DevOps Engineer</h3>
+    <p class="company">CloudOps</p>
+    <p class="location">📍 Remote | ₹12–15 LPA</p>
+    <p class="desc">CI/CD, Docker, Kubernetes.</p>
+    <div class="job-actions">
+        <a href="job-details.html#devops" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 11 -->
+<div class="job-card" data-title="full stack developer" data-location="mumbai" data-type="full time" data-exp="3-5">
+    <h3>Full Stack Developer</h3>
+    <p class="company">NeoTech Systems</p>
+    <p class="location">📍 Mumbai | ₹10–14 LPA</p>
+    <p class="desc">Frontend + backend development using MERN stack.</p>
+    <div class="job-actions">
+        <a href="job-details.html#fullstack" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 12 -->
+<div class="job-card" data-title="cloud engineer" data-location="hyderabad" data-type="full time" data-exp="3-5">
+    <h3>Cloud Engineer</h3>
+    <p class="company">SkyNet Cloud</p>
+    <p class="location">📍 Hyderabad | ₹9–13 LPA</p>
+    <p class="desc">AWS cloud infrastructure and deployment.</p>
+    <div class="job-actions">
+        <a href="job-details.html#cloud" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 13 -->
+<div class="job-card" data-title="business analyst" data-location="delhi" data-type="full time" data-exp="1-3">
+    <h3>Business Analyst</h3>
+    <p class="company">BizInsights</p>
+    <p class="location">📍 Delhi | ₹6–9 LPA</p>
+    <p class="desc">Requirement analysis and stakeholder communication.</p>
+    <div class="job-actions">
+        <a href="job-details.html#business-analyst" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 14 -->
+<div class="job-card" data-title="cyber security analyst" data-location="pune" data-type="full time" data-exp="3-5">
+    <h3>Cyber Security Analyst</h3>
+    <p class="company">SecureNet</p>
+    <p class="location">📍 Pune | ₹11–15 LPA</p>
+    <p class="desc">Security audits, threat analysis, SOC operations.</p>
+    <div class="job-actions">
+        <a href="job-details.html#cyber-security" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 15 -->
+<div class="job-card" data-title="machine learning engineer" data-location="bengaluru" data-type="full time" data-exp="3-5">
+    <h3>Machine Learning Engineer</h3>
+    <p class="company">AI Horizon</p>
+    <p class="location">📍 Bengaluru | ₹14–18 LPA</p>
+    <p class="desc">Build and deploy ML models.</p>
+    <div class="job-actions">
+        <a href="job-details.html#ml" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 16 -->
+<div class="job-card" data-title="network engineer" data-location="noida" data-type="full time" data-exp="1-3">
+    <h3>Network Engineer</h3>
+    <p class="company">NetLink Corp</p>
+    <p class="location">📍 Noida | ₹5–8 LPA</p>
+    <p class="desc">Network configuration and maintenance.</p>
+    <div class="job-actions">
+        <a href="job-details.html#network" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 17 -->
+<div class="job-card" data-title="blockchain developer" data-location="remote" data-type="contract" data-exp="3-5">
+    <h3>Blockchain Developer</h3>
+    <p class="company">ChainWorks</p>
+    <p class="location">📍 Remote | ₹15–20 LPA</p>
+    <p class="desc">Smart contracts and blockchain apps.</p>
+    <div class="job-actions">
+        <a href="job-details.html#blockchain" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 18 -->
+<div class="job-card" data-title="product manager" data-location="gurugram" data-type="full time" data-exp="5+">
+    <h3>Product Manager</h3>
+    <p class="company">InnoProducts</p>
+    <p class="location">📍 Gurugram | ₹18–22 LPA</p>
+    <p class="desc">Product planning and roadmap execution.</p>
+    <div class="job-actions">
+        <a href="job-details.html#product-manager" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 19 -->
+<div class="job-card" data-title="technical writer" data-location="remote" data-type="full time" data-exp="1-3">
+    <h3>Technical Writer</h3>
+    <p class="company">DocuTech</p>
+    <p class="location">📍 Remote | ₹5–7 LPA</p>
+    <p class="desc">Create technical documentation.</p>
+    <div class="job-actions">
+        <a href="job-details.html#technical-writer" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 20 -->
+<div class="job-card" data-title="digital marketing executive" data-location="jaipur" data-type="full time" data-exp="1-3">
+    <h3>Digital Marketing Executive</h3>
+    <p class="company">BrandBoost</p>
+    <p class="location">📍 Jaipur | ₹4–6 LPA</p>
+    <p class="desc">SEO, SEM, and social media marketing.</p>
+    <div class="job-actions">
+        <a href="job-details.html#digital-marketing" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 21 -->
+<div class="job-card" data-title="game developer" data-location="bengaluru" data-type="full time" data-exp="1-3">
+    <h3>Game Developer</h3>
+    <p class="company">PlayForge</p>
+    <p class="location">📍 Bengaluru | ₹7–10 LPA</p>
+    <p class="desc">Develop 2D/3D games using Unity.</p>
+    <div class="job-actions">
+        <a href="job-details.html#game-dev" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 22 -->
+<div class="job-card" data-title="qa automation engineer" data-location="chandigarh" data-type="full time" data-exp="3-5">
+    <h3>QA Automation Engineer</h3>
+    <p class="company">TestPro</p>
+    <p class="location">📍 Chandigarh | ₹8–11 LPA</p>
+    <p class="desc">Automation testing using Selenium.</p>
+    <div class="job-actions">
+        <a href="job-details.html#qa-automation" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 23 -->
+<div class="job-card" data-title="salesforce developer" data-location="pune" data-type="full time" data-exp="1-3">
+    <h3>Salesforce Developer</h3>
+    <p class="company">CRM Masters</p>
+    <p class="location">📍 Pune | ₹7–10 LPA</p>
+    <p class="desc">Custom Salesforce solutions.</p>
+    <div class="job-actions">
+        <a href="job-details.html#salesforce" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 24 -->
+<div class="job-card" data-title="ai research intern" data-location="bengaluru" data-type="internship" data-exp="fresher">
+    <h3>AI Research Intern</h3>
+    <p class="company">DeepThink AI</p>
+    <p class="location">📍 Bengaluru | ₹25k/month</p>
+    <p class="desc">Research AI models and algorithms.</p>
+    <div class="job-actions">
+        <a href="job-details.html#ai-intern" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 25 -->
+<div class="job-card" data-title="content strategist" data-location="kolkata" data-type="full time" data-exp="3-5">
+    <h3>Content Strategist</h3>
+    <p class="company">WriteRight</p>
+    <p class="location">📍 Kolkata | ₹6–9 LPA</p>
+    <p class="desc">Content planning and brand strategy.</p>
+    <div class="job-actions">
+        <a href="job-details.html#content" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 26 -->
+<div class="job-card" data-title="hr recruiter" data-location="indore" data-type="full time" data-exp="1-3">
+    <h3>HR Recruiter</h3>
+    <p class="company">TalentBridge</p>
+    <p class="location">📍 Indore | ₹4–6 LPA</p>
+    <p class="desc">End-to-end recruitment process.</p>
+    <div class="job-actions">
+        <a href="job-details.html#hr" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 27 -->
+<div class="job-card" data-title="power bi developer" data-location="chennai" data-type="full time" data-exp="3-5">
+    <h3>Power BI Developer</h3>
+    <p class="company">DataVista</p>
+    <p class="location">📍 Chennai | ₹9–12 LPA</p>
+    <p class="desc">Dashboards and business analytics.</p>
+    <div class="job-actions">
+        <a href="job-details.html#powerbi" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 28 -->
+<div class="job-card" data-title="embedded systems engineer" data-location="mysuru" data-type="full time" data-exp="1-3">
+    <h3>Embedded Systems Engineer</h3>
+    <p class="company">EmbedTech</p>
+    <p class="location">📍 Mysuru | ₹5–8 LPA</p>
+    <p class="desc">Microcontroller and IoT systems.</p>
+    <div class="job-actions">
+        <a href="job-details.html#embedded" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 29 -->
+<div class="job-card" data-title="ar vr developer" data-location="remote" data-type="contract" data-exp="3-5">
+    <h3>AR/VR Developer</h3>
+    <p class="company">VirtualX</p>
+    <p class="location">📍 Remote | ₹12–16 LPA</p>
+    <p class="desc">Develop immersive AR/VR experiences.</p>
+    <div class="job-actions">
+        <a href="job-details.html#arvr" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+<!-- 30 -->
+<div class="job-card" data-title="site reliability engineer" data-location="bengaluru" data-type="full time" data-exp="5+">
+    <h3>Site Reliability Engineer</h3>
+    <p class="company">ScaleOps</p>
+    <p class="location">📍 Bengaluru | ₹18–24 LPA</p>
+    <p class="desc">Ensure scalability and system reliability.</p>
+    <div class="job-actions">
+        <a href="job-details.html#sre" class="view-btn">View</a>
+        <button class="apply-btn">Apply</button>
+    </div>
+</div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <p>© 2026 HireHubAI | Smart Job Search Platform</p>
+    </footer>
+
+<script src="main.js"></script>
+<script src="jobs-filter.js"></script>
+<script src="jobs-apply.js"></script>
+
+</body>
+</html>

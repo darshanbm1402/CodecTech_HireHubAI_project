@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+body {
+    background: #fbdbd1;
+}
+
+.header {
+    background: #f63928;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.header a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+.header .btn {
+    background: white;
+    color: #f63928;
+    padding: 6px 14px;
+    border-radius: 6px;
+}
+.header a:hover{
+    text-decoration: underline;
+}
+
+.profile-container {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 30px;
+    padding: 40px;
+}
+
+.profile-card,
+.profile-details {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.1);
+    height: fit-content;
+}
+.profile-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-left: 50px;
+}
+.profile-card h2{
+    color:#0885fb;
+    text-align: center;
+}
+.profile-card .role{
+    color: #b448f3;
+    text-align: center;
+}
+.profile-card .upload-btn{
+    margin-right: 10px;
+}
+.profile-card .edit-btn{
+    margin-left: 15px;
+} 
+
+.upload-btn,
+.remove-btn,
+.edit-btn {
+    padding: 8px 16px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.upload-btn {
+    background: #ffe6e1; 
+    color: #f63928; 
+}
+.remove-btn { 
+    background: #ff4d4d; 
+    color: white;
+}
+.edit-btn { 
+    background: #f63928; 
+    color: white; 
+}
+.upload-btn:hover{
+    color: white;
+    background-color: #0885fb;
+}
+.remove-btn:hover,
+.edit-btn:hover{
+    background-color: #b448f3;
+    color: white;
+}
+
+.profile-section {
+    margin-bottom: 15px;
+}
+.profile-section input {
+    padding: 8px;
+    margin-right: 6px;
+    margin-top: 6px;
+}
+.profile-section h3{
+    color:#f63928;
+}
+.profile-section button {
+    padding: 8px 14px;
+    margin: 8px;
+    background-color: #fbdbd1;
+    color: #f63928;
+    border-radius: 20px;
+    border: none;
+}
+
+#profile-experience {
+    display:grid;
+    gap: 5px;
+    width: max-content;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+.chip {
+    background: #ffe6e1;
+    color: #f63928;
+    padding: 6px 12px;
+    border-radius: 20px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+.chip span {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.footer {
+    background: #fd3b3b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

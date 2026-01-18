@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+body {
+    background-color: #fbdbd1;
+    color: #333;
+}
+
+.logo span {
+    color: #f8f3f2;
+}
+
+.header {
+    background-color: #f63928;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header nav a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+.header nav a:hover {
+    text-decoration: underline;
+}
+.header .btn {
+    background-color: white;
+    color: #f63928;
+    padding: 6px 14px;
+    border-radius: 6px;
+}
+
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+}
+.hero h1 {
+    font-size: 38px;
+    color: #f63928;
+}
+.hero span {
+    color: #b448f3;
+}
+.hero p {
+    margin: 15px 0 30px;
+    font-size: 18px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.search-box input {
+    padding: 12px;
+    width: 220px;
+    border-radius: 6px;
+    border: none;
+}
+.search-box button {
+    padding: 12px 20px;
+    border-radius: 6px;
+    border: none;
+    background-color: #f63928;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+.search-box button:hover{
+    background-color: #b448f3;
+}
+
+.features {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+.features h2 {
+    color: #f63928;
+    margin-bottom: 40px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+.feature-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.feature-card:hover {
+    transform: scale(1.1);
+}
+.feature-card h3 {
+    color: #b448f3;
+    margin-bottom: 10px;
+}
+
+.cta {
+    text-align: center;
+    padding: 60px 20px;
+}
+.cta h2 {
+    color: #f63928;
+}
+.cta p {
+    margin: 15px 0;
+}
+.cta button {
+    padding: 12px 30px;
+    background-color: #f63928;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-weight: 600;
+}
+.cta button a{
+    color:white;
+    text-decoration: none;
+}
+.cta button:hover{
+    background-color: #b448f3;
+}
+
+.footer {
+    background-color: #fd3b3b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

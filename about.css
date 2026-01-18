@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+body {
+    background-color: #fbdbd1;
+    color: #333;
+}
+
+.logo span {
+    color: #f8f3f2;
+}
+
+.header {
+    background-color: #f63928;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.header nav a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+.header nav a:hover{
+    text-decoration: underline;
+}
+.header .btn {
+    background-color: white;
+    color: #f63928;
+    padding: 6px 14px;
+    border-radius: 6px;
+}
+
+.about-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+.about-container h2 {
+    text-align: center;
+    color: #f63928;
+    margin-bottom: 20px;
+}
+
+.intro {
+    text-align: center;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+.about-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.about-card:hover{
+    transform: scale(1.1);
+}
+.about-card h3 {
+    color: #b448f3;
+    margin-bottom: 10px;
+}
+
+.tech-stack {
+    margin-top: 50px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.tech-stack:hover{
+    transform: scale(1.1);
+}
+.tech-stack h3 {
+    color: #b448f3;
+    margin-bottom: 15px;
+}
+.tech-stack ul {
+    list-style: none;
+}
+.tech-stack li {
+    margin-bottom: 8px;
+}
+.tech-stack span{
+    color: rgba(0, 0, 0, 1);
+}
+
+.footer {
+    background-color: #fd3b3b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

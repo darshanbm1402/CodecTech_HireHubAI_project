@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Profile | HireHubAI</title>
+    <link rel="stylesheet" href="profile-style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="logo"><span>HireHubAI</span></h1>
+        <nav>
+            <a href="jobs.html">Jobs</a>
+            <a href="applications.html">Applications</a>
+            <a href="saved-jobs.html">Saved Jobs</a>
+            <a href="contact.html">Contact</a>
+            <a href="#" class="btn" id="logoutBtn">Logout</a>
+        </nav>
+    </header>
+    
+    <section class="profile-container">
+        <div class="profile-card">
+            <img id="profileImage" class="profile-img" src="user.jpg" alt="User"> <br>    
+            <h2 id="userName">ABCXYZ</h2>
+            <p class="role" id="userRole"> ROLE</p>
+            <div class="profile-info">
+                <p><strong>Email:</strong> <span id="userEmail">user@example.com</span></p>
+                <p><strong>Location:</strong> <span id="userLocation">India</span></p>
+                <p><strong>Experience:</strong> <span id="userExp"> 0</span> Years</p>
+            </div>
+            <input type="file" id="photoInput" accept="image/*" hidden>
+            <button class="upload-btn" id="uploadPhotoBtn">Change Photo</button>
+            <button class="edit-btn" id="editProfileBtn">Edit Profile</button>
+        </div>
+        
+        <div class="profile-details">
+            <div class="profile-section">
+                <h3>Skills </h3>
+                <input id="skillInput" placeholder="Enter skill & press Add">
+                <button id="addSkillBtn">Add</button>
+                <div id="skillsContainer" class="chips"></div>
+            </div>
+            
+            <div class="profile-section">
+                <h3>Career Preferences </h3>
+                <input id="careerInput" placeholder="Enter preference">
+                <button id="addCareerBtn">Add</button>
+                <div id="careerContainer" class="chips"></div>
+            </div>
+            
+            <div class="profile-section">
+                <h3>Education </h3>
+                <input id="eduInput" placeholder="Degree – College – Location – Year">
+                <button id="addEduBtn">Add</button>
+                <div id="eduContainer" class="chips"></div>
+            </div>
+            
+            <div class="profile-section" id="profile-experience">
+                <h3>Experience</h3>
+                <input id="expCompany" placeholder="Company Name">
+                <input id="expRole" placeholder="Role or specilization">
+                <input id="expLocation" placeholder="Location">
+                <input id="expYears" placeholder="Start – End Year">
+                <button id="addExpBtn">Add Experience</button>
+                <div id="expContainer" class="chips"></div>
+            </div>
+            
+            <div class="profile-section">
+                <h3>Resume</h3>
+                <p id="resumeName">No resume uploaded</p>
+                <input type="file" id="resumeInput" hidden>
+                <button class="upload-btn" id="uploadResumeBtn">Upload Resume</button>
+                <button class="remove-btn" id="removeResumeBtn">Delete Resume</button>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <p>© 2026 HireHubAI | Smart Job Search Platform</p>
+    </footer>
+
+<script src="profile.js"></script>
+<script src="logout.js"></script>
+
+</body>
+</html>
